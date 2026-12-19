@@ -8,7 +8,7 @@ Estudante de **Ciência da Computação** na **Unioeste** (Foz do Iguaçu, PR) e
 - 🎓 Graduando em Ciência da Computação pela **Universidade Estadual do Oeste do Paraná (Unioeste)**.
 - 🎮 Foco em desenvolvimento de jogos digitais.
 - 🛠️ Experiência com **GameMaker Studio (GML)** e desenvolvimento web/desktop 
-- 📫 Contato: **jvvr0608@gmail.com** | 
+- 📫 Contato: **jvvr0608@gmail.com**
 
 ---
 
