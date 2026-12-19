@@ -33,11 +33,3 @@ Estudante de **Ciência da Computação** na **Unioeste** (Foz do Iguaçu, PR) e
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux/WSL-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 </p>
-
----
-
-### Estatísticas no GitHub
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JoaoVicentini10&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoVicentini10&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
