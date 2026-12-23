@@ -1,6 +1,6 @@
 # Salve! Eu sou o João Vitor 👋
 
-Estudante de **Ciência da Computação** na **Unioeste** (Foz do Iguaçu, PR) e desenvolvedor focado em **desenvolvimento de jogos 2D**, algoritmos e engenharia de software.
+Estudante de **Ciência da Computação** na **Unioeste** (Foz do Iguaçu, PR) e desenvolvedor focado em **desenvolvimento de jogos**, algoritmos e engenharia de software.
 
 ---
 
